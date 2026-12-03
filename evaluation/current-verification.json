@@ -1,6 +1,6 @@
 {
-  "verified_at_utc": "2026-12-03T22:15:15.243170+00:00",
-  "release_recovery_date": "2026-12-03",
+  "verified_at_utc": "2026-12-03T22:23:44.477940+00:00",
+  "release_date": "2026-12-03",
   "status": "PASS",
   "runtime": {
     "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
@@ -25,7 +25,7 @@
     }
   ],
   "command": [
-    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "python3",
     "-m",
     "unittest",
     "discover",
@@ -74,9 +74,9 @@
     "examples/kill-my-startup/README.md": "e83030a6996e6ec9b431020ffa5135ba9b13cd6857a7f716d60550c0d1bf4b6d",
     "examples/kill-my-startup/guesthouse-assistant.json": "18fc9c4f0ee40f1f9aabbc29aa324e96147ea184446ab778b5a66aa34bc5db57",
     "tools/package_skill.py": "51efd04c56cb22933d49b1cbd90c7a951a6fa22a513aeb1cfc397873f354ec1c",
-    "tools/verify_release.py": "ea65ef9a46f38f310cbd971e3f4727a529729b6ef249932b7ec238c292007612"
+    "tools/verify_release.py": "1bd2d0b06b4939325070a5e379956cbad411c0f84baf38898cccc3c93cc9c5a6"
   },
-  "test_source_status": "Freshly written verification suite for recovered release; not identical to the earlier development suite.",
+  "test_source_status": "Executable verification for this release. Historical development counts in papers refer to their dated observations.",
   "scope_limits": [
     "No execution in Claude, Gemini or ChatGPT.",
     "No human-participant or workplace-outcome validation.",

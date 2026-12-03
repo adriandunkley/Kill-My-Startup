@@ -9,6 +9,6 @@ test_no_positive_contribution (test_recovery.EconomicsVerification.test_no_posit
 test_unknown_fixed_costs_not_zero (test_recovery.EconomicsVerification.test_unknown_fixed_costs_not_zero) ... ok
 
 ----------------------------------------------------------------------
-Ran 9 tests in 0.141s
+Ran 9 tests in 0.093s
 
 OK
