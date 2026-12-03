@@ -1,0 +1,21 @@
+{
+  "size_bytes": 2077417,
+  "dimensions": [
+    2170,
+    725
+  ],
+  "sha256": "11f0f3c41efbdc056e93a99db6121312aa430b92f2986b63360f1045112e836a",
+  "newly_generated_date": "2026-12-03",
+  "method": "built-in image_gen; copied unchanged",
+  "path": "assets/kill-my-startup-banner.png",
+  "display_export": {
+    "path": "assets/kill-my-startup-banner.jpg",
+    "format": "JPEG",
+    "quality": 93,
+    "chroma_sampling": "4:4:4",
+    "canvas_preserved": true,
+    "description": "Full-resolution display encoding of the generated PNG; no cropping, composition or typography changes.",
+    "sha256": "27d97a7fb68e02d0726dfa5e54b7af4e5ae79b326cf4c7347a3697d8928115c3",
+    "bytes": 378569
+  }
+}

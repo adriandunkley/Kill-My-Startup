@@ -1,0 +1,86 @@
+{
+  "verified_at_utc": "2026-12-03T22:15:15.243170+00:00",
+  "release_recovery_date": "2026-12-03",
+  "status": "PASS",
+  "runtime": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "preserved_files_checked": 24,
+  "packages": [
+    {
+      "host": "claude",
+      "folder": "platforms/claude/kill-my-startup",
+      "files": 5
+    },
+    {
+      "host": "gemini",
+      "folder": "platforms/gemini/kill-my-startup",
+      "files": 5
+    },
+    {
+      "host": "chatgpt",
+      "folder": "platforms/chatgpt/kill-my-startup",
+      "files": 7
+    }
+  ],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests/kill-my-startup",
+    "-p",
+    "test*.py",
+    "-v"
+  ],
+  "tests_run": 9,
+  "test_exit_code": 0,
+  "errors": [],
+  "source_sha256": {
+    "skills/kill-my-startup/SKILL.md": "f2b9969b7e02e188b78fbd3870d2edf4ba9383c74765cf8c3aa24a3712f81bd2",
+    "skills/kill-my-startup/agents/openai.yaml": "2c09ff22a570c34d2a437de1a4eb6c659292efb7e7e1ca011e481eca49e8966f",
+    "skills/kill-my-startup/assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+    "skills/kill-my-startup/references/example.md": "e75b98f9947bff33a738bb1e434a8f0fbb281161c3e8cefe091f4043ca048322",
+    "skills/kill-my-startup/references/method.md": "c5d0d207c73724909df7b06364832bf24669e7590f7e587655cc825e2a8b2cd1",
+    "skills/kill-my-startup/references/templates.md": "b459542d3601dd7d2361bc9bf527f28413ae279e0b68e13f01225800faa6e9f4",
+    "skills/kill-my-startup/scripts/unit_economics.py": "97205e28d9e03ada4de9af237d0b689da2cc71285815b6b3316cbe4abd5e8922",
+    "platforms/chatgpt/README.md": "ffdd84e1660495155c74fd8c938f2e430dc1ce0a5bdf6811b4f15232ee3151f0",
+    "platforms/chatgpt/instructions.md": "07b3934607e29f1aea10afb8ff5ea56a5c248cb75343eba2484a971b7bf24e1e",
+    "platforms/chatgpt/kill-my-startup/SKILL.md": "177279bfd3b121967a7b56f5fbc81c0cf2dcfacfb539b77126285f918bbd1ec3",
+    "platforms/chatgpt/kill-my-startup/agents/openai.yaml": "2c09ff22a570c34d2a437de1a4eb6c659292efb7e7e1ca011e481eca49e8966f",
+    "platforms/chatgpt/kill-my-startup/assets/icon.svg": "83edb7ff1fcb54461e60f8bab4147bf6e24b4f9bb9e5d29283c614f40b811039",
+    "platforms/chatgpt/kill-my-startup/references/example.md": "e75b98f9947bff33a738bb1e434a8f0fbb281161c3e8cefe091f4043ca048322",
+    "platforms/chatgpt/kill-my-startup/references/method.md": "c5d0d207c73724909df7b06364832bf24669e7590f7e587655cc825e2a8b2cd1",
+    "platforms/chatgpt/kill-my-startup/references/templates.md": "b459542d3601dd7d2361bc9bf527f28413ae279e0b68e13f01225800faa6e9f4",
+    "platforms/chatgpt/kill-my-startup/scripts/unit_economics.py": "97205e28d9e03ada4de9af237d0b689da2cc71285815b6b3316cbe4abd5e8922",
+    "platforms/claude/README.md": "bd80da5c2a77ba9777d5f139b88cdc5e96f7f3073709d50b74ebd93e8ec62882",
+    "platforms/claude/instructions.md": "e97a90a8e3763a86784c62e2dfda8b57836adbeba0458b07b4d5cf20b93a90c6",
+    "platforms/claude/kill-my-startup/SKILL.md": "726a83ea7d878e818d0b3d45935e63127ebb80f56044b5d2cdaa12d7730fd525",
+    "platforms/claude/kill-my-startup/references/example.md": "e75b98f9947bff33a738bb1e434a8f0fbb281161c3e8cefe091f4043ca048322",
+    "platforms/claude/kill-my-startup/references/method.md": "c5d0d207c73724909df7b06364832bf24669e7590f7e587655cc825e2a8b2cd1",
+    "platforms/claude/kill-my-startup/references/templates.md": "b459542d3601dd7d2361bc9bf527f28413ae279e0b68e13f01225800faa6e9f4",
+    "platforms/claude/kill-my-startup/scripts/unit_economics.py": "97205e28d9e03ada4de9af237d0b689da2cc71285815b6b3316cbe4abd5e8922",
+    "platforms/gemini/README.md": "2ecbddb28681fe39b3128045cfe0f42c7781c1ea9c3131506bfcd1272938be4c",
+    "platforms/gemini/instructions.md": "d4c67ee9f0a121038b93021562400f5abb40b70efcb5a45f289c2187eb4a6e9b",
+    "platforms/gemini/kill-my-startup/SKILL.md": "a81431228ac097959b6851f38eb17da79a1be55a9741a34fd2c92ab3fc2ed846",
+    "platforms/gemini/kill-my-startup/references/example.md": "e75b98f9947bff33a738bb1e434a8f0fbb281161c3e8cefe091f4043ca048322",
+    "platforms/gemini/kill-my-startup/references/method.md": "c5d0d207c73724909df7b06364832bf24669e7590f7e587655cc825e2a8b2cd1",
+    "platforms/gemini/kill-my-startup/references/templates.md": "b459542d3601dd7d2361bc9bf527f28413ae279e0b68e13f01225800faa6e9f4",
+    "platforms/gemini/kill-my-startup/scripts/unit_economics.py": "97205e28d9e03ada4de9af237d0b689da2cc71285815b6b3316cbe4abd5e8922",
+    "tests/kill-my-startup/README.md": "0bfccc300ed6462ae3e44e5a9ddc92f2aace06328e7464df57bb0c9dbde4425d",
+    "tests/kill-my-startup/test_recovery.py": "3c5f98d38fdec400f78bdc05dba83a3fda22d8cf39bd5124c964c7f44edd0e44",
+    "examples/kill-my-startup/README.md": "e83030a6996e6ec9b431020ffa5135ba9b13cd6857a7f716d60550c0d1bf4b6d",
+    "examples/kill-my-startup/guesthouse-assistant.json": "18fc9c4f0ee40f1f9aabbc29aa324e96147ea184446ab778b5a66aa34bc5db57",
+    "tools/package_skill.py": "51efd04c56cb22933d49b1cbd90c7a951a6fa22a513aeb1cfc397873f354ec1c",
+    "tools/verify_release.py": "ea65ef9a46f38f310cbd971e3f4727a529729b6ef249932b7ec238c292007612"
+  },
+  "test_source_status": "Freshly written verification suite for recovered release; not identical to the earlier development suite.",
+  "scope_limits": [
+    "No execution in Claude, Gemini or ChatGPT.",
+    "No human-participant or workplace-outcome validation.",
+    "Constructed examples are not real project assessments.",
+    "Tests check specified arithmetic, input handling and local protocol behaviour."
+  ]
+}

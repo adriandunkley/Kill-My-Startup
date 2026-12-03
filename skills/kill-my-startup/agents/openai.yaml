@@ -1,0 +1,12 @@
+interface:
+  display_name: Kill My Startup
+  short_description: Test business assumptions before building or spending
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

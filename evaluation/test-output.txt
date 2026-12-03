@@ -1,0 +1,14 @@
+test_actual_cli_matches_function (test_recovery.EconomicsVerification.test_actual_cli_matches_function) ... ok
+test_bad_amounts_rejected (test_recovery.EconomicsVerification.test_bad_amounts_rejected) ... ok
+test_break_even_rounds_up (test_recovery.EconomicsVerification.test_break_even_rounds_up) ... ok
+test_constructed_article_arithmetic (test_recovery.EconomicsVerification.test_constructed_article_arithmetic) ... ok
+test_currency_fee_and_cost_names (test_recovery.EconomicsVerification.test_currency_fee_and_cost_names) ... ok
+test_duplicate_json_rejected_in_actual_cli (test_recovery.EconomicsVerification.test_duplicate_json_rejected_in_actual_cli) ... ok
+test_missing_unknown_fields_rejected (test_recovery.EconomicsVerification.test_missing_unknown_fields_rejected) ... ok
+test_no_positive_contribution (test_recovery.EconomicsVerification.test_no_positive_contribution) ... ok
+test_unknown_fixed_costs_not_zero (test_recovery.EconomicsVerification.test_unknown_fixed_costs_not_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.141s
+
+OK

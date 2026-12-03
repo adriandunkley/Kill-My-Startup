@@ -1,0 +1,10 @@
+{
+  "currency": "USD",
+  "price": "80",
+  "variable_costs": {
+    "hosting": "10",
+    "support": "20"
+  },
+  "revenue_fee_rate": "0.05",
+  "fixed_costs": "920"
+}

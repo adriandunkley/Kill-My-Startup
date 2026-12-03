@@ -1,0 +1,563 @@
+[
+  {
+    "id": "kill-my-startup-c001",
+    "checked": true,
+    "claim": "An impressive demo can hide a weak business. It shows that something can be made. The next question is whether a buyer will pay enough for it, often enough, to cover the work of delivering it.",
+    "type": "recommendation",
+    "basis": "Opening judgement about what a demonstration can establish; it introduces the willingness-to-pay decision and claims no measured prevalence.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c002",
+    "checked": true,
+    "claim": "Kill My Startup is a contrarian skill for that decision. Give it your idea, the evidence you have and the commitment you are considering. It challenges the claim most likely to make the next step wasteful, then helps you design a test. You get a reasoned recommendation, the assumptions behind it and an observation that could change its mind.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "The instructions require a scoped next-commitment review, evidence labels, a recommendation and a reversal condition.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c003",
+    "checked": true,
+    "claim": "A skill is a saved set of instructions and reference files that an AI assistant can use for a repeated task.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/platforms/claude/kill-my-startup",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "The package contains SKILL.md and reference files that provide reusable task instructions.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/platforms/claude/kill-my-startup",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c004",
+    "checked": true,
+    "claim": "The skill is available in versions for Claude, Gemini and ChatGPT. Each uses the same method. The platform files adapt the installation and tool instructions so readers can use the package their account accepts.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "All three platform folders exist. Core reference files and the calculator were compared byte-for-byte across the editions.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c005",
+    "checked": true,
+    "claim": "The Kill My Startup project already asks founders to examine where a business can fail. This skill extends that purpose into a reusable conversation. My request was simple: help people identify gaps before they invest more time or money.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://killmystartup.org/",
+    "source_quality": "Primary author/project website and the supplied commissioning context.",
+    "support": "The project website examines startup failure; the skill’s extension and stated request are the commissioned design brief, not a fabricated personal event."
+  },
+  {
+    "id": "kill-my-startup-c006",
+    "checked": true,
+    "claim": "That requires a fair opponent. A tool that rejects every idea teaches little. It can make caution sound intelligent while leaving the founder with no way to act. This skill must first state the strongest case for the venture. It then asks what would have to be true for that case to hold.",
+    "type": "recommendation",
+    "basis": "Design requirement to steelman the venture before challenge; an editorial choice, not a tested causal effect.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c007",
+    "checked": true,
+    "claim": "A business might have a real customer problem and an unsuitable price. It might have a viable service buried inside a software plan that is too expensive to build. A good review keeps those possibilities separate. The useful outcome is a smaller decision with better evidence.",
+    "type": "recommendation",
+    "basis": "Possible business configurations used to motivate separating price, delivery and demand questions.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c008",
+    "checked": true,
+    "claim": "The name is deliberately blunt. The verdict should be precise. “Stop this development commitment until the buyer is tested” tells a founder what to do. “Your startup will fail” claims more than a conversation can establish.",
+    "type": "recommendation",
+    "basis": "Proposed verdict language distinguishes a scoped commitment from an unsupported prediction about the whole business.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c009",
+    "checked": true,
+    "claim": "Tell the skill what you are deciding: buying inventory, paying for development, hiring, entering another market or extending a pilot. Include the deadline and what can still be reversed. Otherwise it may produce a long business review when you need to decide whether to spend this week.",
+    "type": "recommendation",
+    "basis": "Suggested inputs for a scoped decision brief; commitments and deadlines must come from the user.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c010",
+    "checked": true,
+    "claim": "It should ask for the facts that change that decision and mark the rest as unknown. An unanswered question is an evidence gap. It becomes a negative finding only when there is evidence for one.",
+    "type": "recommendation",
+    "basis": "Evidence-handling rule: absence of an answer remains unknown unless a negative observation supports a finding.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c011",
+    "checked": true,
+    "claim": "Steve Blank's account of customer development starts with hypotheses about the buyer, offer, price and route to market. He writes, “what you build needs to match the hypothesis you want to test.” That is the discipline behind the skill's experiment card. A prototype designed to test technical feasibility cannot, by itself, establish willingness to pay. Read Blank's explanation.",
+    "type": "fact",
+    "source_url": "https://steveblank.com/2015/05/06/",
+    "additional_sources": [],
+    "source_quality": "Primary research/institutional source: original source inspected",
+    "support": "Hypothesis-led customer development and exact 12-word quote at source line 329. Any practical instruction in this block is the article’s stated application; these sources do not validate the released skill.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "verification_basis": [
+      {
+        "url": "https://steveblank.com/2015/05/06/",
+        "checked_via": "https://steveblank.com/2015/05/06/"
+      }
+    ]
+  },
+  {
+    "id": "kill-my-startup-c012",
+    "checked": true,
+    "claim": "In their 2020 study, Camuffo and colleagues examined a scientific approach to entrepreneurial decisions in a randomised trial involving 116 Italian startups. The treatment taught founders to frame and test hypotheses. Their 2024 study combined four trials involving 759 firms in Italy and the United Kingdom, finding changes in termination and a more focused pattern of business-model changes. These studies examined entrepreneurial training. They did not test this AI skill or establish that it improves outcomes for Caribbean founders. Original trial; replication and extension.",
+    "type": "fact",
+    "source_url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2018.3249",
+    "additional_sources": [
+      "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.3580"
+    ],
+    "source_quality": "Primary research/institutional source: original source inspected; Primary research/institutional source: original source inspected",
+    "support": "Randomised trial includes 116 Italian startups; treatment teaches hypothesis formulation and tests. Combined analysis has four trials and 759 firms; Milan/Turin/London settings; greater termination and more focused pivot patterns. This includes the earlier trial, not four extra independent trials. Any practical instruction in this block is the article’s stated application; these sources do not validate the released skill.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "verification_basis": [
+      {
+        "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.2018.3249",
+        "checked_via": "https://pubsonline.informs.org/doi/10.1287/mnsc.2018.3249"
+      },
+      {
+        "url": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.3580",
+        "checked_via": "https://sms.onlinelibrary.wiley.com/doi/full/10.1002/smj.3580"
+      }
+    ]
+  },
+  {
+    "id": "kill-my-startup-c013",
+    "checked": true,
+    "claim": "I have used that research to design a repeatable review. The evidence labels, decision brief and four possible recommendations are choices in this release. Their usefulness needs to be tested. Publishing the method and its code makes those choices open to inspection.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "The reference method defines evidence labels, a decision brief and four recommendation outcomes as release design choices, with no effectiveness validation claim.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c014",
+    "checked": true,
+    "claim": "Gary Klein's premortem asks teams to imagine failure and identify its causes. Read the approach. In this skill, the suggested causes become questions for investigation. Each still needs an observation before it can justify changing the commitment.",
+    "type": "fact",
+    "source_url": "https://hbr.org/2007/09/performing-a-project-premortem",
+    "additional_sources": [],
+    "source_quality": "Primary research/institutional source: Publisher article summary and publisher-store description checked; article paraphrase stays within the 25-word source budget.",
+    "support": "Klein describes a premortem in which the team envisages failure and considers causes. Any practical instruction in this block is the article’s stated application; these sources do not validate the released skill.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "verification_basis": [
+      {
+        "url": "https://hbr.org/2007/09/performing-a-project-premortem",
+        "checked_via": "https://store.hbr.org/product/performing-a-project-premortem/F0709A"
+      }
+    ]
+  },
+  {
+    "id": "kill-my-startup-c015",
+    "checked": true,
+    "claim": "An interview can establish that someone reports a problem. A completed payment establishes a different fact. Repeat use addresses another. The skill records which claim each observation can answer, along with its source and limitation.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "The method and templates keep the claim, observation, source and limitation together; different observations answer different business questions.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c016",
+    "checked": true,
+    "claim": "It also checks whether evidence is independent. Three assistants repeating the same forecast have not supplied three market observations. Three articles summarising one study still lead back to one study. You need the underlying observation before you can judge its relevance.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "The method requires inspection of underlying evidence and its independence; repeated model answers or summaries are not counted as independent observations.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c017",
+    "checked": true,
+    "claim": "The skill offers four modes. Quick Check examines the main assumption in a short idea. Full Teardown reviews a supplied plan. Experiment turns a concern into a test. Recheck compares new evidence with the rules you agreed before collecting it.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "SKILL.md specifies Quick Check, Full Teardown, Experiment and Recheck and describes these functions.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c018",
+    "checked": true,
+    "claim": "The process begins with the buyer and their current workaround. It separates the person using the product from the person approving payment. It asks what would make a switch worthwhile after migration, training and other costs are included. An employee may want a tool while a manager sees no reason to change the budget.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "The method begins with buyer/user separation, current workaround and switching costs. The employee/manager sentence illustrates the distinction.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c019",
+    "checked": true,
+    "claim": "Next, it examines how the business will reach that buyer and deliver the offer. “We will advertise online” becomes a question about a particular audience, channel and sales process. “The AI handles it” becomes a question about exceptions, review time and the person responsible when an answer is wrong.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "The method checks acquisition, delivery, exceptions and responsibility. Quoted marketing phrases are examples to interrogate, not reported client statements.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c020",
+    "checked": true,
+    "claim": "It then checks the economics. Contribution is the money left from a sale after the costs that grow with that sale. The review includes payment charges, refunds and human checking when they apply. It keeps cash collected separate from invoices and keeps currencies separate unless a dated exchange rate is supplied.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "The unit-economics method includes variable costs, payment charges, refunds and review labour where applicable, and separates currency and cash assumptions.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c021",
+    "checked": true,
+    "claim": "Finally, it ranks the assumptions by the consequence of being wrong and the strength of the available evidence. The first test should address a material uncertainty that can still change the decision. A lengthy list of minor objections can distract from the one assumption carrying the whole plan.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "The method prioritises material assumptions by consequences and available evidence. The advice about test choice is an application of that design.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c022",
+    "checked": true,
+    "claim": "The output is Continue, Change, Stop This Commitment or Insufficient Evidence. Every recommendation must state its scope and what could overturn it. Strong evidence should be allowed to win.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "The documented outcomes are Continue, Change, Stop This Commitment and Insufficient Evidence, each scoped with a reversal condition.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c023",
+    "checked": true,
+    "claim": "The skill does not give a percentage chance of business failure. The evidence rarely justifies that precision. It gives you a claim, a reason to care and a way to investigate it. You can challenge each part.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "SKILL.md prohibits unsupported failure probabilities. The paragraph describes the intended output and its evidentiary limit.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c024",
+    "checked": true,
+    "claim": "Consider a practice case involving a booking assistant for small guesthouses in Jamaica. The founder is considering USD 4,000 of development. 25 owners have said they like the idea, but none has paid. Those figures are constructed inputs for the example, not reported business results.",
+    "type": "illustration",
+    "basis": "Constructed teaching inputs: USD 4,000 next commitment, 25 positive comments and zero payments. No customer or observed venture is asserted.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c025",
+    "checked": true,
+    "claim": "The proposed monthly price is USD 80. Delivery, review and support are estimated at USD 30 per customer, with a further charge equal to 5% of revenue. Fixed monthly costs are USD 920. The revenue charge is USD 4, leaving USD 46 contribution per customer. At those assumptions, 20 paying customers would cover the fixed costs.",
+    "type": "illustration",
+    "basis": "Constructed arithmetic: 5% × USD 80 = USD 4; 80 - 30 - 4 = USD 46 contribution; 920/46 = 20. This covers monthly fixed costs, not recovery of the USD 4,000 build.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c026",
+    "checked": true,
+    "claim": "That arithmetic does not tell us whether 20 customers are available, whether they will stay or whether the review-time estimate is realistic. It shows which questions matter next. The skill should recommend a limited paid pilot before the full build, provided the team can deliver the promised service and the terms are clear.",
+    "type": "recommendation",
+    "basis": "Interpretation of the constructed break-even calculation; a bounded pilot is suggested while actual demand, retention and cost remain unknown.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c027",
+    "checked": true,
+    "claim": "For this exercise, the founder could recruit 10 owners who receive booking enquiries and control the relevant budget. The pilot would record offers, payments, delivery time, exceptions and refund requests. A proposed rule might permit another small pilot after 3 completed payments and positive observed contribution. That threshold is a choice for this exercise. It is not a market benchmark.",
+    "type": "recommendation",
+    "basis": "Proposed teaching test with 10 suitable owners and a 3-payment progression condition. These are design choices, not success benchmarks or sample-size claims.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c028",
+    "checked": true,
+    "claim": "If nobody pays, the review must inspect the recruitment and offer before declaring demand absent. The wrong contact, an unclear promise or a failed demonstration could explain the result. If the team never reaches the intended buyer, the result may be inconclusive.",
+    "type": "recommendation",
+    "basis": "Alternative explanations for a negative or inconclusive pilot, presented as reasons to inspect recruitment and delivery.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c029",
+    "checked": true,
+    "claim": "The Jamaican setting gives this practice case a place to investigate. It does not make its assumptions true. Ask each guesthouse about its booking channels, payment arrangements and busiest periods. Check the language customers use and whether enquiries arrive when staff can respond. Use current local sources where a regulation or payment restriction affects delivery.",
+    "type": "illustration",
+    "basis": "The Jamaican case remains illustrative. Local booking/payment/language questions are proposed investigations, not claims about typical guesthouses.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c030",
+    "checked": true,
+    "claim": "Keep the same discipline when moving to another Caribbean market. Do not copy the assumed price or buying behaviour because the islands share a region. The skill should identify what must be checked again.",
+    "type": "recommendation",
+    "basis": "Recommended retesting when entering another market; no regional uniformity is assumed.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c031",
+    "checked": true,
+    "claim": "AI can invent a convincing objection. It can overvalue a familiar business model or overlook a niche that a founder understands well. The founder should ask for the strongest competing explanation and the evidence behind the criticism. An unsupported criticism deserves the same scrutiny as an unsupported promise.",
+    "type": "recommendation",
+    "basis": "A precautionary review instruction to scrutinise AI objections and competing explanations; no measured error rate or client result is claimed.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c032",
+    "checked": true,
+    "claim": "A short experiment can also reject an idea prematurely. The buying cycle may be longer than the timebox. A small sample may miss the people who need the service. A founder may change the offer midway through the test and then combine incompatible results. The experiment card makes those choices visible, but a person must still judge them.",
+    "type": "recommendation",
+    "basis": "Reasoned limitations of short tests, buyer sampling and changing offers; no reported trial is asserted.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c033",
+    "checked": true,
+    "claim": "The arithmetic tool has a narrower job. It calculates a scenario from supplied numbers. It cannot verify that a cost is complete, that a customer can pay or that an invoice will settle on time. A positive contribution estimate can coexist with a cash shortage.",
+    "type": "fact",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "source_url": "https://github.com/adriandunkley/Kill-My-Startup/tree/main/skills/kill-my-startup/references",
+    "additional_sources": [],
+    "source_quality": "First-party method/package evidence inspected in the staged repository. It establishes documented contents and required behaviour, not empirical effectiveness or guaranteed model compliance.",
+    "support": "The standard-library calculator computes supplied scenarios and cannot establish the truth or completeness of business inputs.",
+    "verification_basis": "/workspace/scratch/42b699105d48/Kill-My-Startup/skills/kill-my-startup/references",
+    "remote_url_status": "Staged target; public reachability to be checked by root after publication."
+  },
+  {
+    "id": "kill-my-startup-c034",
+    "checked": true,
+    "claim": "Keep confidential customer information out of public examples. The skill can draft an interview or a budget proposal; it needs the user's actual authority before contacting people, spending money or changing records. The person making the business decision remains accountable for it.",
+    "type": "recommendation",
+    "basis": "Recommended confidentiality and authority boundaries for the supplied workflow.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c035",
+    "checked": true,
+    "claim": "A recheck should show the old claim, the new evidence and the resulting decision. If you change the threshold, record why before using it. This helps prevent an endless series of tests in which every result somehow justifies the original plan.",
+    "type": "recommendation",
+    "basis": "Recommended recheck record and pre-use documentation of changed thresholds.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c036",
+    "checked": true,
+    "claim": "It also protects a good idea from habitual scepticism. When the evidence improves, the recommendation should improve with it.",
+    "type": "recommendation",
+    "basis": "Recommended evidentiary consistency: favourable new evidence should be allowed to alter a sceptical recommendation.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c037",
+    "checked": true,
+    "claim": "Start with a decision small enough to examine and important enough to matter. Use these steps to establish a useful first review.",
+    "type": "recommendation",
+    "basis": "Transition to suggested next actions, not an empirical claim.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c038",
+    "checked": true,
+    "claim": "Write the customer, offer, price and next commitment in a short brief. Attach the evidence you already have and say which amounts are estimates. Set a decision date.",
+    "type": "recommendation",
+    "basis": "Suggested contents of a decision brief.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c039",
+    "checked": true,
+    "claim": "Ask the skill to find the weakest material assumption and the strongest case for proceeding. Require it to show what evidence would change its recommendation.",
+    "type": "recommendation",
+    "basis": "Suggested review prompt that requires both challenge and reversal conditions.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c040",
+    "checked": true,
+    "claim": "Design one test with a 7-day review point, or a longer period that matches the buying cycle. Record the baseline, observation and decision rules before collecting results. Measure what happened and retain inconclusive cases.",
+    "type": "recommendation",
+    "basis": "Seven days is a proposed review point, explicitly extended when the buying cycle requires it; it is not an empirically established optimal duration.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c041",
+    "checked": true,
+    "claim": "You can begin with this prompt:",
+    "type": "recommendation",
+    "basis": "Introduces a copy-ready example prompt.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c042",
+    "checked": true,
+    "claim": "Use Kill My Startup in Full Teardown mode. My next decision is [commitment] by [date]. My buyer is [buyer], the offer is [offer], and the price is [amount and currency]. Here is my evidence. Separate facts from assumptions, challenge the strongest version of the idea, check the economics and propose one test. State what would change your recommendation.",
+    "type": "recommendation",
+    "basis": "Proposed prompt with visible user-supplied placeholders, not a reported conversation.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c043",
+    "checked": true,
+    "claim": "For Claude, use the Claude skill folder and its reference files. Claude's current instructions describe uploading a skill package through Customize and Skills. Claude installation guide.",
+    "type": "fact",
+    "source_url": "https://support.claude.com/en/articles/12512180-use-skills-in-claude",
+    "additional_sources": [],
+    "source_quality": "Official vendor guidance: original source inspected",
+    "support": "Custom skill ZIP upload through Customize > Skills; account/organisation prerequisites apply. Any practical instruction in this block is the article’s stated application; these sources do not validate the released skill.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "verification_basis": [
+      {
+        "url": "https://support.claude.com/en/articles/12512180-use-skills-in-claude",
+        "checked_via": "https://support.claude.com/en/articles/12512180-use-skills-in-claude"
+      }
+    ]
+  },
+  {
+    "id": "kill-my-startup-c044",
+    "checked": true,
+    "claim": "For Gemini, use the Gemini skill package. Google's current Skills interface accepts a SKILL.md file or a folder containing it and reference files. Accounts still showing Gems can use the included Gem instructions where that feature remains available. Gemini installation guide.",
+    "type": "fact",
+    "source_url": "https://support.google.com/gemini/answer/17094296",
+    "additional_sources": [],
+    "source_quality": "Official vendor guidance: original source inspected",
+    "support": "Skills can be created from SKILL.md or a folder/ZIP with SKILL.md and supported reference files. Any practical instruction in this block is the article’s stated application; these sources do not validate the released skill.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "verification_basis": [
+      {
+        "url": "https://support.google.com/gemini/answer/17094296",
+        "checked_via": "https://support.google.com/gemini/answer/17094296"
+      }
+    ]
+  },
+  {
+    "id": "kill-my-startup-c045",
+    "checked": true,
+    "claim": "For ChatGPT, use the native skill package in an account with Skills available. The repository also includes Project instructions for a project containing the reference files. Follow the options visible in your account; the package does not grant access to private business systems. ChatGPT Projects guide; plugins and skills.",
+    "type": "fact",
+    "source_url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+    "additional_sources": [
+      "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    ],
+    "source_quality": "Official vendor guidance: original source inspected; Official vendor guidance: original source inspected",
+    "support": "Projects collect chats, files and instructions for ongoing work. Plugins can include skills, tools and knowledge; this does not grant automatic access to private records. Any practical instruction in this block is the article’s stated application; these sources do not validate the released skill.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00",
+    "verification_basis": [
+      {
+        "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+        "checked_via": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
+      },
+      {
+        "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
+        "checked_via": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+      }
+    ]
+  },
+  {
+    "id": "kill-my-startup-c046",
+    "checked": true,
+    "claim": "Open the public repository, select Kill My Startup and keep the decision brief with your next test. Further applications appear at AI Boss HQ and the Caribbean AI Association. The Kill My Startup site carries the wider project.",
+    "type": "recommendation",
+    "basis": "Navigation and suggested next action. Repository destination checked against the staged repository; live availability awaits publication.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  },
+  {
+    "id": "kill-my-startup-c047",
+    "checked": true,
+    "claim": "Setup and local skill files · Method and references · Evaluation record",
+    "type": "recommendation",
+    "basis": "Navigation labels for the setup, reference and evaluation artifacts.",
+    "reviewer": "independent-editor-h1",
+    "checked_at": "2026-12-03T04:19:04+00:00"
+  }
+]
