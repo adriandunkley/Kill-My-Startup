@@ -4,6 +4,8 @@
 
 # Kill My Startup
 
+<img src="assets/kill-my-startup-cover.png" alt="Kill My Startup by Adrian Dunkley — book cover" width="360" />
+
 Challenge the assumption carrying your next business commitment. Build the strongest case for the idea, identify what could break it, and choose an affordable test before spending more.
 
 Developed by [Adrian Dunkley](https://adriandunkley.net/).
