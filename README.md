@@ -1,16 +1,20 @@
-<p align="center">
-  <img src="assets/kill-my-startup-banner.jpg" alt="A folded-paper startup confronting a deliberate stress test" width="100%" />
-</p>
+<p align="center"><img src="assets/kill-my-startup-cover.png" alt="Kill My Startup by Adrian Dunkley book cover" width="310" /></p>
 
 # Kill My Startup
 
-<img src="assets/kill-my-startup-cover.png" alt="Kill My Startup by Adrian Dunkley — book cover" width="360" />
+By [Adrian Dunkley](https://adriandunkley.net/)
 
-Challenge the assumption carrying your next business commitment. Build the strongest case for the idea, identify what could break it, and choose an affordable test before spending more.
+## Table of contents
 
-Developed by [Adrian Dunkley](https://adriandunkley.net/).
+[Install a skill](#start-here) · [Test a decision](#try-one-real-task) · [Read the method](#how-the-method-works) · [Evidence and limits](#evidence-and-limits)
 
-The skill produces a decision brief, an evidence ledger, material failure modes, a unit-economics scenario and a reversal condition. Its contrarian role concerns the business case; it does not attack the founder.
+### [Would you fund the reorder service?](field-course/README.md)
+
+A wholesale bakery likes the idea. Will it pay enough to cover the checking time? Interview a buyer, test how many accounts you can serve and decide whether to keep spending.
+
+[Worksheet](field-course/worksheet.md) · [Notebook](field-course/practice.ipynb) · [Python](field-course/practice.py) · [Worked answers](field-course/answers.md)
+
+The skill records evidence, tests what could break the business case and calculates the contribution per sale. Decide before the test which result would change your mind.
 
 ## Start here
 
@@ -76,3 +80,11 @@ The [evaluation record](evaluation/README.md) separates preserved development ob
 ## Licence
 
 [MIT](LICENSE). Referenced research and third-party quotations retain their original rights and attribution.
+
+<p align="center">
+  <img src="assets/kill-my-startup-banner.jpg" alt="A folded-paper startup confronting a deliberate stress test" width="100%" />
+</p>
+
+## Citation and editions
+
+[Cite this book](CITATION.cff) · [Attribution and integrity checks](ATTRIBUTION.md) · [DUNKLEY book directory](https://github.com/caribbeanai/The-AI-Playbook/blob/main/BOOKS.md)

@@ -1,3 +1,4 @@
+# Author: Adrian Dunkley
 """Release verification written 2026-12-03; not the lost original test source."""
 from pathlib import Path
 import copy, importlib.util, json, subprocess, sys, tempfile, unittest

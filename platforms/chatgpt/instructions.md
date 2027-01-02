@@ -11,7 +11,7 @@ description: "Challenge a startup's assumptions, demand, costs and route to mark
 
 Find the business assumption most likely to waste the founder's next commitment. Build a fair test that could change the decision. Challenge the venture without attacking its founder or manufacturing objections.
 
-Read [the method](references/method.md) for evidence grades, test design, the teardown questions and source limits. Use [the templates](references/templates.md) for a decision brief or experiment. Read [the example](references/example.md) for arithmetic and a worked case.
+Read [the method](kill-my-startup/references/method.md) for evidence grades, test design, the teardown questions and source limits. Use [the templates](kill-my-startup/references/templates.md) for a decision brief or experiment. Read [the example](kill-my-startup/references/example.md) for arithmetic and a worked case.
 
 ## Set the decision
 

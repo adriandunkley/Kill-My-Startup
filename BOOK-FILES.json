@@ -1,0 +1,260 @@
+{
+  "author": "Adrian Dunkley",
+  "repository": "https://github.com/adriandunkley/Kill-My-Startup",
+  "edition": "2027-01-02",
+  "base_revision": "41c2cab06942415b7491b9d37092144a1205e718",
+  "files": {
+    ".github/workflows/verify.yml": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "e1a88ee4ce25b4acf226ded918cbdb7e5773d1a6"
+    },
+    ".gitignore": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "eaaf653049d603a010a79df63cb84e2c04816cee"
+    },
+    "LICENSE": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "cafc4461108a66b670bcfb762c33536b1507d846"
+    },
+    "README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "781baacdb2194ec8426b47a162475c93579bb82e13d0ceda68830976329c25c3"
+    },
+    "articles/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a87c4f9bde9c6d56d2a8b2cc56ed349b7a1462f4a22bedd2f3db2c7a0d141602"
+    },
+    "articles/kill-my-startup-skill.html": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "c19bb4591a3f64885ef3f6050ea420de8e42fcd4"
+    },
+    "assets/banner-provenance.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4fdc3c93ef39c5a412475cb59b4655199c04fa86"
+    },
+    "assets/kill-my-startup-banner.jpg": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "eb5f3759d02ba6c1d91bf8a03648d30361553864"
+    },
+    "assets/kill-my-startup-cover.png": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "d8ce255928155aebb8257bf3f60656649dfa3cae"
+    },
+    "assets/kill-my-startup-overview.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "971c36fa170e8d83c02d82f7b4fe5f4271abb1ff6a3008b11b1026ee3798b768"
+    },
+    "assets/kill-my-startup-review-process.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ae9c2a9ece67cc7e25fe700597b894b91d9e988e862c535e73e8bd7d85a64f3b"
+    },
+    "evaluation/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "c0fb06f240fed86c521a3361400a4a7b76371ca26a03ec2e7508072008854c72"
+    },
+    "evaluation/current-verification.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "4635e3581fbfa58a39a88700fa242c09aeb21be9"
+    },
+    "evaluation/package-build-check.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "7f2677b48ca549d4d7a651d50fba67c55140f824"
+    },
+    "evaluation/source-manifest.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "37cb48351ec0819d424c944fd7dde4530b87723a"
+    },
+    "evaluation/test-output.txt": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "d82db8edadfbd564ddda89710b78009dda4422d2"
+    },
+    "examples/kill-my-startup/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "a1d43165584234412551ad9aae8fa3b4a0af1b3d7583ee4c8a6fc83c0289d5dc"
+    },
+    "examples/kill-my-startup/guesthouse-assistant.json": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "81b4962e9abe41c037602dff380a56399df8b794"
+    },
+    "platforms/chatgpt/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "e4585dd326fd3580d841e2332b5a2ee5f769d7c30e1c85ea36146125aa2684fd"
+    },
+    "platforms/chatgpt/instructions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "99c707ab6b26d5165219862a01a702f1c8d57a26d44a8702ee0d0d9c68031eb0"
+    },
+    "platforms/chatgpt/kill-my-startup/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "e31cc733cba857392d5a14c58c9db529c1785fca"
+    },
+    "platforms/chatgpt/kill-my-startup/agents/openai.yaml": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "cb7e57ea5e20607107e7716692bbe7dd31da4758"
+    },
+    "platforms/chatgpt/kill-my-startup/assets/icon.svg": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "5bcb29464976c04bb88d6789b409698d995b61fd"
+    },
+    "platforms/chatgpt/kill-my-startup/references/example.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "b472fddcce976fa2a32c5d7f00bfab4bdb9c2c5d"
+    },
+    "platforms/chatgpt/kill-my-startup/references/method.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "01a3fa49b05f925185afbefe22773c4ce437a5e9"
+    },
+    "platforms/chatgpt/kill-my-startup/references/templates.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "7017a6a12320dccd7ba6ee8d3db9bca398c12b7e"
+    },
+    "platforms/chatgpt/kill-my-startup/scripts/unit_economics.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "d4542254fc0943adabe178ab80b0401dae94981b"
+    },
+    "platforms/claude/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "3c6994dd1a12d70e41f3f76de8c3b2f4ae0f34b9209581f6404d05912bc88ec4"
+    },
+    "platforms/claude/instructions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "8ceae9755251de17e041728c24fecc2cf7ee17f8105551c06b8d8dcccb8129da"
+    },
+    "platforms/claude/kill-my-startup/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "5f7d322d8196e4bc2eec97c4f9fcfd3bc820a6a6"
+    },
+    "platforms/claude/kill-my-startup/references/example.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "b472fddcce976fa2a32c5d7f00bfab4bdb9c2c5d"
+    },
+    "platforms/claude/kill-my-startup/references/method.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "01a3fa49b05f925185afbefe22773c4ce437a5e9"
+    },
+    "platforms/claude/kill-my-startup/references/templates.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "7017a6a12320dccd7ba6ee8d3db9bca398c12b7e"
+    },
+    "platforms/claude/kill-my-startup/scripts/unit_economics.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "d4542254fc0943adabe178ab80b0401dae94981b"
+    },
+    "platforms/gemini/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b4d2fd0b319aab9cf6fca609143ebf2b1b254c7f6b0e935e32d6988b498c9e5b"
+    },
+    "platforms/gemini/instructions.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "34581cf155b582c5ad8d8560f8b954e32e69de44c3a73b867bad667adde98703"
+    },
+    "platforms/gemini/kill-my-startup/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "fc2eaab15697e307f4570da3320cb5ec92814676"
+    },
+    "platforms/gemini/kill-my-startup/references/example.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "b472fddcce976fa2a32c5d7f00bfab4bdb9c2c5d"
+    },
+    "platforms/gemini/kill-my-startup/references/method.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "01a3fa49b05f925185afbefe22773c4ce437a5e9"
+    },
+    "platforms/gemini/kill-my-startup/references/templates.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "7017a6a12320dccd7ba6ee8d3db9bca398c12b7e"
+    },
+    "platforms/gemini/kill-my-startup/scripts/unit_economics.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "d4542254fc0943adabe178ab80b0401dae94981b"
+    },
+    "skills/kill-my-startup/SKILL.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "aaf2c9c647ac3309b3759c636ac679ccde3287a4"
+    },
+    "skills/kill-my-startup/agents/openai.yaml": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "cb7e57ea5e20607107e7716692bbe7dd31da4758"
+    },
+    "skills/kill-my-startup/assets/icon.svg": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "5bcb29464976c04bb88d6789b409698d995b61fd"
+    },
+    "skills/kill-my-startup/references/example.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "b472fddcce976fa2a32c5d7f00bfab4bdb9c2c5d"
+    },
+    "skills/kill-my-startup/references/method.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "01a3fa49b05f925185afbefe22773c4ce437a5e9"
+    },
+    "skills/kill-my-startup/references/templates.md": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "7017a6a12320dccd7ba6ee8d3db9bca398c12b7e"
+    },
+    "skills/kill-my-startup/scripts/unit_economics.py": {
+      "book_author": "Adrian Dunkley",
+      "git_blob": "d4542254fc0943adabe178ab80b0401dae94981b"
+    },
+    "tests/kill-my-startup/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d34472231a6c4aa9ebb083efe71d48b9bdf53b407c0597df95f08d72edf1feec"
+    },
+    "tests/kill-my-startup/test_recovery.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "5c74dcaf16d54fdd6b695de0b01e830f2e1fb04d017108ca35c5288e9f11e5fc"
+    },
+    "tools/package_skill.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "dae7ee0d1317b6ae45d6320102f3525b1934c000fcf05a34d14c8e41c3b2c26a"
+    },
+    "tools/verify_release.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "9b9db13b7dd13094286e2f42d78ca5a1229ad03ffc7fe3b499790768fa77f84d"
+    },
+    "ATTRIBUTION.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "642ef795395c596fe3cd6a3e9cc1ed660168206d247878f193601973134098af"
+    },
+    "CITATION.cff": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "76e07ba0dbf2d1296bba76992b739a91b2b89f255fab67c44e41748b3dc55699"
+    },
+    "CONTRIBUTING.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "367519be411a342b91a682368b2b1b81330f909d4cc9f6729c4664236732478f"
+    },
+    "field-course/README.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "457cd2849a1cc9e07566e99041a1786618b6dc28a0997b6fc26bd454ae13962a"
+    },
+    "field-course/answers.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "b9f01d640976b4e26d05cac1c82acd8844c69fcbd0a7e4a854e97b008f43dd1d"
+    },
+    "field-course/compare_cases.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "586ad5ea3839a71b9d7c1bcb930ab419434d88b195fddb52a3c611c8089c7567"
+    },
+    "field-course/decision.svg": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "0a6d6c5a1c69928398f06f31757dcf4303dbb6eef7c6df7781acebe55d72b85b"
+    },
+    "field-course/practice.ipynb": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "ebdfdf6e247b9122b0e99e75dbca422bfa57423db28e73ecc8020eab05081e63"
+    },
+    "field-course/practice.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "fba764415bc91efb31a31cb7e541061d6dee2d27ff67588cc39fdb4d4a212d81"
+    },
+    "field-course/worksheet.md": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "d08942886d44d739a9c53c4b2eedb19a01f90f0ee983868c2e64253fc34b7b78"
+    },
+    "verify_book.py": {
+      "book_author": "Adrian Dunkley",
+      "sha256": "1be2e5e30f8d2b9455f133be423641c3105a23a433d6228cc86b16570cfabdb5"
+    }
+  }
+}

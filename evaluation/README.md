@@ -1,5 +1,7 @@
 # Evaluation record
 
+*By Adrian Dunkley*
+
 ## Current release verification
 
 Nine unit-economics tests check arithmetic, invalid inputs and CLI behaviour.
